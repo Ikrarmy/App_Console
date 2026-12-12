@@ -1,0 +1,180 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Fichiers sources">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Fichiers d'en-tête">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Fichiers de ressources">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Chapitre.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Choix.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Consequence.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="ConsequenceDrapeau.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="ConsequenceIndice.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="ConsequenceRelation.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="ConsequenceSecret.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="ConsequenceSurvie.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Console.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Echo.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="EtatPartie.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="GestionnaireHistoire.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Histoire_Chapitre1.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Histoire_Chapitre2.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Histoire_Chapitre3.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Histoire_Chapitre4.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Histoire_Chapitre5.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Historique.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Indice.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Lieu.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Histoire_Lieux.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Inventaire.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Jeu.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Personnage.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="PersonnageJouable.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Relation.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="SceneCode.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="SceneFrequence.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Chapitre.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="Choix.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="Consequence.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="ConsequenceDrapeau.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="ConsequenceIndice.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="ConsequenceRelation.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="ConsequenceSecret.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="ConsequenceSurvie.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="Console.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="Echo.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="EtatPartie.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="GestionnaireHistoire.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="Historique.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="Indice.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="Lieu.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="Inventaire.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="Jeu.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="Personnage.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="PersonnageJouable.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="Relation.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="SceneCode.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+    <ClInclude Include="SceneFrequence.h">
+      <Filter>Fichiers d'en-tête</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <ProjectGuid>{59292A10-2116-4624-803C-1000AF188580}</ProjectGuid>
+    <RootNamespace>TheSilentFrequency</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="Chapitre.cpp" />
+    <ClCompile Include="Choix.cpp" />
+    <ClCompile Include="Consequence.cpp" />
+    <ClCompile Include="ConsequenceDrapeau.cpp" />
+    <ClCompile Include="ConsequenceIndice.cpp" />
+    <ClCompile Include="ConsequenceRelation.cpp" />
+    <ClCompile Include="ConsequenceSecret.cpp" />
+    <ClCompile Include="ConsequenceSurvie.cpp" />
+    <ClCompile Include="Console.cpp" />
+    <ClCompile Include="Echo.cpp" />
+    <ClCompile Include="EtatPartie.cpp" />
+    <ClCompile Include="GestionnaireHistoire.cpp" />
+    <ClCompile Include="Histoire_Chapitre1.cpp" />
+    <ClCompile Include="Histoire_Chapitre2.cpp" />
+    <ClCompile Include="Histoire_Chapitre3.cpp" />
+    <ClCompile Include="Histoire_Chapitre4.cpp" />
+    <ClCompile Include="Histoire_Chapitre5.cpp" />
+    <ClCompile Include="Historique.cpp" />
+    <ClCompile Include="Indice.cpp" />
+    <ClCompile Include="Lieu.cpp" />
+    <ClCompile Include="Histoire_Lieux.cpp" />
+    <ClCompile Include="Inventaire.cpp" />
+    <ClCompile Include="Jeu.cpp" />
+    <ClCompile Include="Personnage.cpp" />
+    <ClCompile Include="PersonnageJouable.cpp" />
+    <ClCompile Include="Relation.cpp" />
+    <ClCompile Include="Scene.cpp" />
+    <ClCompile Include="SceneCode.cpp" />
+    <ClCompile Include="SceneFrequence.cpp" />
+    <ClCompile Include="main.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Chapitre.h" />
+    <ClInclude Include="Choix.h" />
+    <ClInclude Include="Consequence.h" />
+    <ClInclude Include="ConsequenceDrapeau.h" />
+    <ClInclude Include="ConsequenceIndice.h" />
+    <ClInclude Include="ConsequenceRelation.h" />
+    <ClInclude Include="ConsequenceSecret.h" />
+    <ClInclude Include="ConsequenceSurvie.h" />
+    <ClInclude Include="Console.h" />
+    <ClInclude Include="Echo.h" />
+    <ClInclude Include="EtatPartie.h" />
+    <ClInclude Include="GestionnaireHistoire.h" />
+    <ClInclude Include="Historique.h" />
+    <ClInclude Include="Indice.h" />
+    <ClInclude Include="Lieu.h" />
+    <ClInclude Include="Inventaire.h" />
+    <ClInclude Include="Jeu.h" />
+    <ClInclude Include="Personnage.h" />
+    <ClInclude Include="PersonnageJouable.h" />
+    <ClInclude Include="Relation.h" />
+    <ClInclude Include="Scene.h" />
+    <ClInclude Include="SceneCode.h" />
+    <ClInclude Include="SceneFrequence.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>
